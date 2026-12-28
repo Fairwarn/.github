@@ -8,8 +8,8 @@
 
 Fairwarn builds small, deterministic, open-source security tools with plain-English output and strict boundaries.
 
-- **[Fairtail](https://github.com/Fairwarn/fairtail)** (flagship) - turns a fresh Debian or Ubuntu VPS into a zero-public-port, Tailscale-only server with prove-before-close SSH checks and automatic 75-second rollback
-- **[Fairwarn](https://github.com/Fairwarn/fairwarn)** - runs 27 passive security checks on a public website and writes a plain-English HTML, PDF, or JSON report with standards citations (`v0.4.0`, stable)
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fairwarn/fairtail/main/assets/brand/fairtail-icon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fairwarn/fairtail/main/assets/brand/fairtail-icon-light.svg"><img src="https://raw.githubusercontent.com/Fairwarn/fairtail/main/assets/brand/fairtail-icon-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> **[Fairtail](https://github.com/Fairwarn/fairtail)** (flagship) - turns a fresh Debian or Ubuntu VPS into a zero-public-port, Tailscale-only server with prove-before-close SSH checks and automatic 75-second rollback
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fairwarn/.github/main/profile/fairwarn-logo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fairwarn/.github/main/profile/fairwarn-logo-light.svg"><img src="https://raw.githubusercontent.com/Fairwarn/.github/main/profile/fairwarn-logo-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> **[Fairwarn](https://github.com/Fairwarn/fairwarn)** - runs 27 passive security checks on a public website and writes a plain-English HTML, PDF, or JSON report with standards citations (`v0.4.0`, stable)
 
 ## Open source
 
