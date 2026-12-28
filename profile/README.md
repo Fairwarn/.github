@@ -1,8 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fairwarn/.github/main/profile/fairwarn-logo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fairwarn/.github/main/profile/fairwarn-logo-light.svg">
-  <img width="84" alt="Fairwarn" src="https://raw.githubusercontent.com/Fairwarn/.github/main/profile/fairwarn-logo-light.svg">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fairwarn/.github/main/profile/fairwarn-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fairwarn/.github/main/profile/fairwarn-banner-light.svg">
+    <img width="100%" alt="Fairwarn. Small, deterministic, open-source security tools." src="https://raw.githubusercontent.com/Fairwarn/.github/main/profile/fairwarn-banner-light.svg">
+  </picture>
+</p>
 
 # Fairwarn
 
